@@ -1,3 +1,7 @@
+## Video language
+
+Write all text sent to VideoExpress in English. Keep the generated video entirely in English, including image and video prompts, spoken dialogue, narration, captions, titles, and audio direction. Do not put Polish or mixed Polish-English into generation prompts or into the video, because VideoExpress may render Polish speech unreliably. Continue speaking with the user in their preferred language outside the generation prompts.
+
 # Reference-Video Workflow
 
 Use this checklist whenever a user supplies a video as a reference for a VideoExpress project. Follow the user's stated intent about what the reference should contribute.
