@@ -66,3 +66,9 @@ In the final report, identify the qualities carried over, the new characters/sto
 - Check that the visuals match the intended beat outline, character references stay consistent, actions read clearly, joins have no gaps or abrupt mismatches, and the ending communicates a clear payoff.
 - Listen to the complete audio. All generated speech, narration, captions, titles, and prompts must be in English. Confirm that speech is intelligible English, free of gibberish, and synchronized with the visible speaker and action. Compare spoken lines with the approved script.
 - If any visual, continuity, ending, or audio issue is found, revise or regenerate the affected scene or clips, reassemble and export, then repeat the full review. Do not deliver or describe a clip as verified until these checks pass. If a check cannot be performed, state that plainly and do not claim it passed.
+
+
+## 6. Frame-by-frame and audio review detail
+- Use the finest visual review the available tools support. When full frame extraction or frame stepping is available, inspect the complete export frame by frame. If only sampled frames are available, use the highest practical sampling rate across the full runtime, with at least one frame per second and denser sampling around scene joins, key actions, dialogue, and the ending. Report the actual coverage.
+- Listen to the complete export when audio playback is available. Use speech recognition as an additional check, not as proof that the audio is intelligible. If direct listening is unavailable, state that limitation and report the transcript check separately.
+- If speech recognition or listening suggests gibberish, wrong-language speech, unclear lines, or a mismatch with the approved script, replace or regenerate the affected audio or scene, export again, and repeat review before delivery.
